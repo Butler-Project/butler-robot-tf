@@ -1,0 +1,393 @@
+<?xml version="1.0" ?>
+<!-- Generated using onshape-to-robot -->
+<!-- Onshape https://cad.onshape.com/documents/954cd5d72cc31a292cc02503/w/3547b6c7551692c6e2ec0906/e/b9b7387244d0282b739eb401 -->
+<robot name="brob_mini_urdf">
+  <!-- Link base_link -->
+  <link name="base_link">
+    <inertial>
+      <origin xyz="0.00122215 -9.7967e-06 0.0725443" rpy="0 0 0"/>
+      <mass value="0.959213"/>
+      <inertia ixx="0.00334213" ixy="4.91438e-06" ixz="0.000196694" iyy="0.00330476" iyz="-1.22385e-05" izz="0.00172574"/>
+    </inertial>
+    <!-- Part left_panel -->
+    <visual>
+      <origin xyz="1.38778e-17 -0.000149998 -0.0002" rpy="4.74926e-19 -0 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/left_panel.stl"/>
+      </geometry>
+      <material name="left_panel_material">
+        <color rgba="0.917647 0.917647 0.917647 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="1.38778e-17 -0.000149998 -0.0002" rpy="4.74926e-19 -0 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/left_panel.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part left_wheel_shaft -->
+    <visual>
+      <origin xyz="2.81372e-14 -0.0003 -0.000929026" rpy="4.74926e-19 -0 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/left_wheel_shaft.stl"/>
+      </geometry>
+      <material name="left_wheel_shaft_material">
+        <color rgba="0.172549 0.172549 0.172549 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="2.81372e-14 -0.0003 -0.000929026" rpy="4.74926e-19 -0 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/left_wheel_shaft.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part led_matrix_cover -->
+    <visual>
+      <origin xyz="-0.000141421 -0.0001 -0.00314142" rpy="1.33967e-18 -7.70372e-34 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/led_matrix_cover.stl"/>
+      </geometry>
+      <material name="led_matrix_cover_material">
+        <color rgba="0.0784314 0.0784314 0.0823529 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.000141421 -0.0001 -0.00314142" rpy="1.33967e-18 -7.70372e-34 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/led_matrix_cover.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part right_panel -->
+    <visual>
+      <origin xyz="-6.93889e-18 -5.00018e-05 -0.0002" rpy="4.74926e-19 -0 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/right_panel.stl"/>
+      </geometry>
+      <material name="right_panel_material">
+        <color rgba="0.917647 0.917647 0.917647 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-6.93889e-18 -5.00018e-05 -0.0002" rpy="4.74926e-19 -0 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/right_panel.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part imu_2 -->
+    <visual>
+      <origin xyz="7.93559e-05 -9.84017e-05 -4.99325e-05" rpy="4.74926e-19 -0 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/imu.stl"/>
+      </geometry>
+      <material name="imu_2_material">
+        <color rgba="1 1 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="7.93559e-05 -9.84017e-05 -4.99325e-05" rpy="4.74926e-19 -0 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/imu.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part led_matrix_mount -->
+    <visual>
+      <origin xyz="0.000114712 -0.000100001 -0.00288529" rpy="1.33967e-18 -3.46667e-33 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/led_matrix_mount.stl"/>
+      </geometry>
+      <material name="led_matrix_mount_material">
+        <color rgba="0.627451 0.627451 0.643137 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0.000114712 -0.000100001 -0.00288529" rpy="1.33967e-18 -3.46667e-33 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/led_matrix_mount.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part right_wheel_shaft -->
+    <visual>
+      <origin xyz="2.8165e-14 0.0001 -0.000929026" rpy="4.74926e-19 -0 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/right_wheel_shaft.stl"/>
+      </geometry>
+      <material name="right_wheel_shaft_material">
+        <color rgba="0.172549 0.172549 0.172549 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="2.8165e-14 0.0001 -0.000929026" rpy="4.74926e-19 -0 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/right_wheel_shaft.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part t_mini_plus_step -->
+    <visual>
+      <origin xyz="-3.46945e-18 -0.0001 -0.0010465" rpy="4.74926e-19 -0 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/t_mini_plus_step.stl"/>
+      </geometry>
+      <material name="t_mini_plus_step_material">
+        <color rgba="0 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-3.46945e-18 -0.0001 -0.0010465" rpy="4.74926e-19 -0 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/t_mini_plus_step.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part vslot2020 -->
+    <visual>
+      <origin xyz="-0.000928932 -0.0001 -0.0003" rpy="4.74926e-19 -0 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/vslot2020.stl"/>
+      </geometry>
+      <material name="vslot2020_material">
+        <color rgba="0.8 0.8 0.8 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.000928932 -0.0001 -0.0003" rpy="4.74926e-19 -0 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/vslot2020.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part cover_body -->
+    <visual>
+      <origin xyz="1.30104e-18 -0.0001 -0.003" rpy="4.74926e-19 -0 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/cover_body.stl"/>
+      </geometry>
+      <material name="cover_body_material">
+        <color rgba="0.34902 0.376471 0.4 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="1.30104e-18 -0.0001 -0.003" rpy="4.74926e-19 -0 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/cover_body.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part main_body -->
+    <visual>
+      <origin xyz="0 -0.0001 -0.0002" rpy="4.74926e-19 -0 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/main_body.stl"/>
+      </geometry>
+      <material name="main_body_material">
+        <color rgba="0.34902 0.376471 0.4 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 -0.0001 -0.0002" rpy="4.74926e-19 -0 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/main_body.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part battery -->
+    <visual>
+      <origin xyz="-0.00116719 -0.0001 0.0058" rpy="4.74926e-19 -0 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/battery.stl"/>
+      </geometry>
+      <material name="battery_material">
+        <color rgba="0.494118 0.494118 0.52549 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.00116719 -0.0001 0.0058" rpy="4.74926e-19 -0 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/battery.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part right_wheel_mount -->
+    <visual>
+      <origin xyz="4.33681e-19 -0.0001 -0.0001" rpy="4.74926e-19 -0 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/right_wheel_mount.stl"/>
+      </geometry>
+      <material name="right_wheel_mount_material">
+        <color rgba="0.0784314 0.0784314 0.0823529 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="4.33681e-19 -0.0001 -0.0001" rpy="4.74926e-19 -0 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/right_wheel_mount.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part left_wheel_mount -->
+    <visual>
+      <origin xyz="4.33681e-19 -0.0001 -0.0001" rpy="4.74926e-19 -0 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/left_wheel_mount.stl"/>
+      </geometry>
+      <material name="left_wheel_mount_material">
+        <color rgba="0.0784314 0.0784314 0.0823529 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="4.33681e-19 -0.0001 -0.0001" rpy="4.74926e-19 -0 1.5708"/>
+      <geometry>
+        <mesh filename="package://assets/left_wheel_mount.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Frame imu (dummy link + fixed joint) -->
+  <link name="imu">
+    <origin xyz="0 0 0" rpy="0 -0 0"/>
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="1e-9"/>
+      <inertia ixx="0" ixy="0" ixz="0" iyy="0" iyz="0" izz="0"/>
+    </inertial>
+  </link>
+  <joint name="imu_frame" type="fixed">
+    <origin xyz="0.0410001 -0.0123916 0.131122" rpy="-3.14159 -0.785398 -3.14159"/>
+    <parent link="base_link"/>
+    <child link="imu"/>
+    <axis xyz="0 0 0"/>
+  </joint>
+  <!-- Frame lidar (dummy link + fixed joint) -->
+  <link name="lidar">
+    <origin xyz="0 0 0" rpy="0 -0 0"/>
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="1e-9"/>
+      <inertia ixx="0" ixy="0" ixz="0" iyy="0" iyz="0" izz="0"/>
+    </inertial>
+  </link>
+  <joint name="lidar_frame" type="fixed">
+    <origin xyz="-3.46945e-18 -0.0001 0.163325" rpy="-4.74926e-19 -0 1.5708"/>
+    <parent link="base_link"/>
+    <child link="lidar"/>
+    <axis xyz="0 0 0"/>
+  </joint>
+  <!-- Frame optical_odom (dummy link + fixed joint) -->
+  <link name="optical_odom">
+    <origin xyz="0 0 0" rpy="0 -0 0"/>
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="1e-9"/>
+      <inertia ixx="0" ixy="0" ixz="0" iyy="0" iyz="0" izz="0"/>
+    </inertial>
+  </link>
+  <joint name="optical_odom_frame" type="fixed">
+    <origin xyz="-0.0661 0.00974315 0.0505696" rpy="3.14159 1.5708 0"/>
+    <parent link="base_link"/>
+    <child link="optical_odom"/>
+    <axis xyz="0 0 0"/>
+  </joint>
+  <!-- Frame camera (dummy link + fixed joint) -->
+  <link name="camera">
+    <origin xyz="0 0 0" rpy="0 -0 0"/>
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="1e-9"/>
+      <inertia ixx="0" ixy="0" ixz="0" iyy="0" iyz="0" izz="0"/>
+    </inertial>
+  </link>
+  <joint name="camera_frame" type="fixed">
+    <origin xyz="0.0534285 0.0099337 0.107379" rpy="0 4.74926e-19 4.93038e-32"/>
+    <parent link="base_link"/>
+    <child link="camera"/>
+    <axis xyz="0 0 0"/>
+  </joint>
+  <!-- Link left_wheel_tire -->
+  <link name="left_wheel_tire">
+    <inertial>
+      <origin xyz="-1.41004e-07 1.56884e-09 0.0192343" rpy="0 0 0"/>
+      <mass value="0.36028"/>
+      <inertia ixx="0.000253656" ixy="-2.06683e-09" ixz="-6.52291e-10" iyy="0.000253653" iyz="2.33711e-10" izz="0.000410084"/>
+    </inertial>
+    <!-- Part left_wheel -->
+    <visual>
+      <origin xyz="0 0 -0.0376" rpy="-1.17334 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/left_wheel.stl"/>
+      </geometry>
+      <material name="left_wheel_material">
+        <color rgba="0.172549 0.172549 0.172549 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 -0.0376" rpy="-1.17334 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/left_wheel.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part left_wheel_tire -->
+    <visual>
+      <origin xyz="-7.23528e-13 -3.86201e-14 -0.0378" rpy="0.397454 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/left_wheel_tire.stl"/>
+      </geometry>
+      <material name="left_wheel_tire_material">
+        <color rgba="0.184314 0.184314 0.184314 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-7.23528e-13 -3.86201e-14 -0.0378" rpy="0.397454 -1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/left_wheel_tire.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from base_link to left_wheel_tire -->
+  <joint name="wheel_left_revolute" type="continuous">
+    <origin xyz="2.81368e-14 0.0373 -0.000929026" rpy="1.5708 -4.74926e-19 -3.14159"/>
+    <parent link="base_link"/>
+    <child link="left_wheel_tire"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10"/>
+  </joint>
+  <!-- Link right_wheel_tire -->
+  <link name="right_wheel_tire">
+    <inertial>
+      <origin xyz="-5.21681e-08 -5.53064e-08 0.0206844" rpy="0 0 0"/>
+      <mass value="0.360273"/>
+      <inertia ixx="0.000253649" ixy="4.27995e-10" ixz="-4.77134e-10" iyy="0.000253649" iyz="-4.72538e-10" izz="0.000410073"/>
+    </inertial>
+    <!-- Part right_wheel -->
+    <visual>
+      <origin xyz="-1.94818e-19 2.1684e-19 -0.03615" rpy="1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/right_wheel.stl"/>
+      </geometry>
+      <material name="right_wheel_material">
+        <color rgba="0.172549 0.172549 0.172549 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-1.94818e-19 2.1684e-19 -0.03615" rpy="1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/right_wheel.stl"/>
+      </geometry>
+    </collision>
+    <!-- Part right_wheel_tire -->
+    <visual>
+      <origin xyz="-4.18434e-17 1.0842e-19 -0.03635" rpy="1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/right_wheel_tire.stl"/>
+      </geometry>
+      <material name="right_wheel_tire_material">
+        <color rgba="0.184314 0.184314 0.184314 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-4.18434e-17 1.0842e-19 -0.03635" rpy="1.5708 1.5708 0"/>
+      <geometry>
+        <mesh filename="package://assets/right_wheel_tire.stl"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from base_link to right_wheel_tire -->
+  <joint name="wheel_right_revolute" type="continuous">
+    <origin xyz="2.8165e-14 -0.03605 -0.000929026" rpy="-1.5708 0.0118413 -3.14159"/>
+    <parent link="base_link"/>
+    <child link="right_wheel_tire"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10"/>
+  </joint>
+</robot>
